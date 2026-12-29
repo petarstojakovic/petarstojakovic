@@ -1,4 +1,4 @@
-### Creative Director & Design Engineer
+### Creative Director, Design Engineer
 
 Fourteen years in design, the last ten as founder of **[FIFTYSEVEN](https://fiftyseven.co)**, a branding and design studio that makes complex technology easy to understand. Sets the creative direction and, on web projects, works as the design engineer too.
 
